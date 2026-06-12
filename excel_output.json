@@ -1,0 +1,4188 @@
+{
+  "status": "FEASIBLE",
+  "objective_value": 12315,
+  "tracks": [
+    {
+      "track": "Schiene 1",
+      "rooms": [
+        {
+          "room": "Aula",
+          "room_id": "r1",
+          "capacity": 20,
+          "workshop": {
+            "workshop_id": "ws17",
+            "title": "Energizer mit wenig Material",
+            "track": "Schiene 1",
+            "track_index": 0,
+            "room": "Aula",
+            "room_id": "r1",
+            "room_capacity": 20,
+            "leaders": [
+              {
+                "id": "p28",
+                "name": "Person 28"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p07",
+                "name": "Person 07",
+                "preference_rank": 1
+              },
+              {
+                "id": "p09",
+                "name": "Person 09",
+                "preference_rank": 1
+              },
+              {
+                "id": "p26",
+                "name": "Person 26",
+                "preference_rank": 1
+              },
+              {
+                "id": "p49",
+                "name": "Person 49",
+                "preference_rank": 1
+              },
+              {
+                "id": "p52",
+                "name": "Person 52",
+                "preference_rank": 1
+              },
+              {
+                "id": "p13",
+                "name": "Person 13",
+                "preference_rank": 2
+              },
+              {
+                "id": "p30",
+                "name": "Person 30",
+                "preference_rank": 2
+              },
+              {
+                "id": "p36",
+                "name": "Person 36",
+                "preference_rank": 2
+              },
+              {
+                "id": "p47",
+                "name": "Person 47",
+                "preference_rank": 2
+              },
+              {
+                "id": "p14",
+                "name": "Person 14",
+                "preference_rank": 3
+              },
+              {
+                "id": "p20",
+                "name": "Person 20",
+                "preference_rank": 3
+              },
+              {
+                "id": "p05",
+                "name": "Person 05",
+                "preference_rank": 4
+              },
+              {
+                "id": "p33",
+                "name": "Person 33",
+                "preference_rank": 4
+              },
+              {
+                "id": "p57",
+                "name": "Person 57",
+                "preference_rank": 4
+              },
+              {
+                "id": "p01",
+                "name": "Person 01",
+                "preference_rank": 5
+              },
+              {
+                "id": "p50",
+                "name": "Person 50",
+                "preference_rank": 5
+              },
+              {
+                "id": "p56",
+                "name": "Person 56",
+                "preference_rank": 6
+              },
+              {
+                "id": "p23",
+                "name": "Person 23",
+                "preference_rank": null
+              },
+              {
+                "id": "p35",
+                "name": "Person 35",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 19,
+            "occupancy": 20
+          }
+        },
+        {
+          "room": "Atelier",
+          "room_id": "r2",
+          "capacity": 14,
+          "workshop": {
+            "workshop_id": "ws15",
+            "title": "Entscheiden mit vielen Interessen",
+            "track": "Schiene 1",
+            "track_index": 0,
+            "room": "Atelier",
+            "room_id": "r2",
+            "room_capacity": 14,
+            "leaders": [
+              {
+                "id": "p03",
+                "name": "Person 03"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p38",
+                "name": "Person 38",
+                "preference_rank": 1
+              },
+              {
+                "id": "p40",
+                "name": "Person 40",
+                "preference_rank": 1
+              },
+              {
+                "id": "p51",
+                "name": "Person 51",
+                "preference_rank": 1
+              },
+              {
+                "id": "p25",
+                "name": "Person 25",
+                "preference_rank": 2
+              },
+              {
+                "id": "p31",
+                "name": "Person 31",
+                "preference_rank": 2
+              },
+              {
+                "id": "p32",
+                "name": "Person 32",
+                "preference_rank": 2
+              },
+              {
+                "id": "p58",
+                "name": "Person 58",
+                "preference_rank": 2
+              },
+              {
+                "id": "p59",
+                "name": "Person 59",
+                "preference_rank": 2
+              },
+              {
+                "id": "p60",
+                "name": "Person 60",
+                "preference_rank": 3
+              },
+              {
+                "id": "p19",
+                "name": "Person 19",
+                "preference_rank": 5
+              },
+              {
+                "id": "p29",
+                "name": "Person 29",
+                "preference_rank": 5
+              },
+              {
+                "id": "p18",
+                "name": "Person 18",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 12,
+            "occupancy": 13
+          }
+        },
+        {
+          "room": "Werkraum",
+          "room_id": "r3",
+          "capacity": 12,
+          "workshop": {
+            "workshop_id": "ws01",
+            "title": "Visual Storytelling",
+            "track": "Schiene 1",
+            "track_index": 0,
+            "room": "Werkraum",
+            "room_id": "r3",
+            "room_capacity": 12,
+            "leaders": [
+              {
+                "id": "p21",
+                "name": "Person 21"
+              },
+              {
+                "id": "p12",
+                "name": "Person 12"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p34",
+                "name": "Person 34",
+                "preference_rank": 1
+              },
+              {
+                "id": "p48",
+                "name": "Person 48",
+                "preference_rank": 1
+              },
+              {
+                "id": "p15",
+                "name": "Person 15",
+                "preference_rank": 2
+              },
+              {
+                "id": "p54",
+                "name": "Person 54",
+                "preference_rank": 2
+              },
+              {
+                "id": "p55",
+                "name": "Person 55",
+                "preference_rank": 2
+              },
+              {
+                "id": "p22",
+                "name": "Person 22",
+                "preference_rank": 3
+              },
+              {
+                "id": "p27",
+                "name": "Person 27",
+                "preference_rank": 3
+              },
+              {
+                "id": "p44",
+                "name": "Person 44",
+                "preference_rank": 3
+              },
+              {
+                "id": "p45",
+                "name": "Person 45",
+                "preference_rank": 3
+              }
+            ],
+            "attendee_count": 9,
+            "occupancy": 11
+          }
+        },
+        {
+          "room": "Seminar 1",
+          "room_id": "r4",
+          "capacity": 10,
+          "workshop": {
+            "workshop_id": "ws16",
+            "title": "Projekte sichtbar machen",
+            "track": "Schiene 1",
+            "track_index": 0,
+            "room": "Seminar 1",
+            "room_id": "r4",
+            "room_capacity": 10,
+            "leaders": [
+              {
+                "id": "p06",
+                "name": "Person 06"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p10",
+                "name": "Person 10",
+                "preference_rank": 1
+              },
+              {
+                "id": "p02",
+                "name": "Person 02",
+                "preference_rank": 2
+              },
+              {
+                "id": "p08",
+                "name": "Person 08",
+                "preference_rank": 2
+              },
+              {
+                "id": "p24",
+                "name": "Person 24",
+                "preference_rank": 2
+              },
+              {
+                "id": "p43",
+                "name": "Person 43",
+                "preference_rank": 2
+              },
+              {
+                "id": "p41",
+                "name": "Person 41",
+                "preference_rank": 3
+              },
+              {
+                "id": "p42",
+                "name": "Person 42",
+                "preference_rank": 3
+              },
+              {
+                "id": "p39",
+                "name": "Person 39",
+                "preference_rank": 5
+              },
+              {
+                "id": "p37",
+                "name": "Person 37",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 9,
+            "occupancy": 10
+          }
+        },
+        {
+          "room": "Seminar 2",
+          "room_id": "r5",
+          "capacity": 8,
+          "workshop": {
+            "workshop_id": "ws05",
+            "title": "Sketchnotes fuer Teams",
+            "track": "Schiene 1",
+            "track_index": 0,
+            "room": "Seminar 2",
+            "room_id": "r5",
+            "room_capacity": 8,
+            "leaders": [
+              {
+                "id": "p04",
+                "name": "Person 04"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p53",
+                "name": "Person 53",
+                "preference_rank": 1
+              },
+              {
+                "id": "p17",
+                "name": "Person 17",
+                "preference_rank": 4
+              },
+              {
+                "id": "p46",
+                "name": "Person 46",
+                "preference_rank": 4
+              },
+              {
+                "id": "p16",
+                "name": "Person 16",
+                "preference_rank": 5
+              },
+              {
+                "id": "p11",
+                "name": "Person 11",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 5,
+            "occupancy": 6
+          }
+        }
+      ]
+    },
+    {
+      "track": "Schiene 2",
+      "rooms": [
+        {
+          "room": "Aula",
+          "room_id": "r1",
+          "capacity": 20,
+          "workshop": {
+            "workshop_id": "ws18",
+            "title": "Barrierearm moderieren",
+            "track": "Schiene 2",
+            "track_index": 1,
+            "room": "Aula",
+            "room_id": "r1",
+            "room_capacity": 20,
+            "leaders": [
+              {
+                "id": "p27",
+                "name": "Person 27"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p16",
+                "name": "Person 16",
+                "preference_rank": 1
+              },
+              {
+                "id": "p17",
+                "name": "Person 17",
+                "preference_rank": 1
+              },
+              {
+                "id": "p39",
+                "name": "Person 39",
+                "preference_rank": 1
+              },
+              {
+                "id": "p41",
+                "name": "Person 41",
+                "preference_rank": 1
+              },
+              {
+                "id": "p57",
+                "name": "Person 57",
+                "preference_rank": 1
+              },
+              {
+                "id": "p58",
+                "name": "Person 58",
+                "preference_rank": 1
+              },
+              {
+                "id": "p18",
+                "name": "Person 18",
+                "preference_rank": 2
+              },
+              {
+                "id": "p49",
+                "name": "Person 49",
+                "preference_rank": 2
+              },
+              {
+                "id": "p10",
+                "name": "Person 10",
+                "preference_rank": 3
+              },
+              {
+                "id": "p25",
+                "name": "Person 25",
+                "preference_rank": 3
+              },
+              {
+                "id": "p26",
+                "name": "Person 26",
+                "preference_rank": 3
+              },
+              {
+                "id": "p36",
+                "name": "Person 36",
+                "preference_rank": 4
+              },
+              {
+                "id": "p20",
+                "name": "Person 20",
+                "preference_rank": 5
+              },
+              {
+                "id": "p28",
+                "name": "Person 28",
+                "preference_rank": 5
+              },
+              {
+                "id": "p02",
+                "name": "Person 02",
+                "preference_rank": null
+              },
+              {
+                "id": "p13",
+                "name": "Person 13",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 16,
+            "occupancy": 17
+          }
+        },
+        {
+          "room": "Atelier",
+          "room_id": "r2",
+          "capacity": 14,
+          "workshop": {
+            "workshop_id": "ws13",
+            "title": "Peer-Learning gut designen",
+            "track": "Schiene 2",
+            "track_index": 1,
+            "room": "Atelier",
+            "room_id": "r2",
+            "room_capacity": 14,
+            "leaders": [
+              {
+                "id": "p33",
+                "name": "Person 33"
+              },
+              {
+                "id": "p09",
+                "name": "Person 09"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p06",
+                "name": "Person 06",
+                "preference_rank": 1
+              },
+              {
+                "id": "p08",
+                "name": "Person 08",
+                "preference_rank": 1
+              },
+              {
+                "id": "p29",
+                "name": "Person 29",
+                "preference_rank": 1
+              },
+              {
+                "id": "p31",
+                "name": "Person 31",
+                "preference_rank": 1
+              },
+              {
+                "id": "p23",
+                "name": "Person 23",
+                "preference_rank": 2
+              },
+              {
+                "id": "p04",
+                "name": "Person 04",
+                "preference_rank": 3
+              },
+              {
+                "id": "p21",
+                "name": "Person 21",
+                "preference_rank": 3
+              },
+              {
+                "id": "p32",
+                "name": "Person 32",
+                "preference_rank": 3
+              },
+              {
+                "id": "p40",
+                "name": "Person 40",
+                "preference_rank": 3
+              },
+              {
+                "id": "p01",
+                "name": "Person 01",
+                "preference_rank": 4
+              },
+              {
+                "id": "p03",
+                "name": "Person 03",
+                "preference_rank": 5
+              }
+            ],
+            "attendee_count": 11,
+            "occupancy": 13
+          }
+        },
+        {
+          "room": "Werkraum",
+          "room_id": "r3",
+          "capacity": 12,
+          "workshop": {
+            "workshop_id": "ws07",
+            "title": "Podcasting Basics",
+            "track": "Schiene 2",
+            "track_index": 1,
+            "room": "Werkraum",
+            "room_id": "r3",
+            "room_capacity": 12,
+            "leaders": [
+              {
+                "id": "p53",
+                "name": "Person 53"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p05",
+                "name": "Person 05",
+                "preference_rank": 1
+              },
+              {
+                "id": "p22",
+                "name": "Person 22",
+                "preference_rank": 1
+              },
+              {
+                "id": "p24",
+                "name": "Person 24",
+                "preference_rank": 1
+              },
+              {
+                "id": "p43",
+                "name": "Person 43",
+                "preference_rank": 1
+              },
+              {
+                "id": "p37",
+                "name": "Person 37",
+                "preference_rank": 2
+              },
+              {
+                "id": "p44",
+                "name": "Person 44",
+                "preference_rank": 2
+              },
+              {
+                "id": "p56",
+                "name": "Person 56",
+                "preference_rank": 2
+              },
+              {
+                "id": "p30",
+                "name": "Person 30",
+                "preference_rank": 3
+              },
+              {
+                "id": "p35",
+                "name": "Person 35",
+                "preference_rank": 3
+              },
+              {
+                "id": "p48",
+                "name": "Person 48",
+                "preference_rank": 3
+              },
+              {
+                "id": "p51",
+                "name": "Person 51",
+                "preference_rank": 5
+              }
+            ],
+            "attendee_count": 11,
+            "occupancy": 12
+          }
+        },
+        {
+          "room": "Seminar 1",
+          "room_id": "r4",
+          "capacity": 10,
+          "workshop": {
+            "workshop_id": "ws11",
+            "title": "Konflikte klaeren",
+            "track": "Schiene 2",
+            "track_index": 1,
+            "room": "Seminar 1",
+            "room_id": "r4",
+            "room_capacity": 10,
+            "leaders": [
+              {
+                "id": "p38",
+                "name": "Person 38"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p12",
+                "name": "Person 12",
+                "preference_rank": 1
+              },
+              {
+                "id": "p14",
+                "name": "Person 14",
+                "preference_rank": 1
+              },
+              {
+                "id": "p50",
+                "name": "Person 50",
+                "preference_rank": 1
+              },
+              {
+                "id": "p54",
+                "name": "Person 54",
+                "preference_rank": 1
+              },
+              {
+                "id": "p47",
+                "name": "Person 47",
+                "preference_rank": 3
+              },
+              {
+                "id": "p52",
+                "name": "Person 52",
+                "preference_rank": 3
+              },
+              {
+                "id": "p59",
+                "name": "Person 59",
+                "preference_rank": 3
+              },
+              {
+                "id": "p11",
+                "name": "Person 11",
+                "preference_rank": 4
+              },
+              {
+                "id": "p60",
+                "name": "Person 60",
+                "preference_rank": 4
+              }
+            ],
+            "attendee_count": 9,
+            "occupancy": 10
+          }
+        },
+        {
+          "room": "Seminar 2",
+          "room_id": "r5",
+          "capacity": 8,
+          "workshop": {
+            "workshop_id": "ws04",
+            "title": "Kreative Schreibimpulse",
+            "track": "Schiene 2",
+            "track_index": 1,
+            "room": "Seminar 2",
+            "room_id": "r5",
+            "room_capacity": 8,
+            "leaders": [
+              {
+                "id": "p42",
+                "name": "Person 42"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p45",
+                "name": "Person 45",
+                "preference_rank": 1
+              },
+              {
+                "id": "p07",
+                "name": "Person 07",
+                "preference_rank": 2
+              },
+              {
+                "id": "p46",
+                "name": "Person 46",
+                "preference_rank": 2
+              },
+              {
+                "id": "p15",
+                "name": "Person 15",
+                "preference_rank": 4
+              },
+              {
+                "id": "p34",
+                "name": "Person 34",
+                "preference_rank": 4
+              },
+              {
+                "id": "p55",
+                "name": "Person 55",
+                "preference_rank": 5
+              },
+              {
+                "id": "p19",
+                "name": "Person 19",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 7,
+            "occupancy": 8
+          }
+        }
+      ]
+    },
+    {
+      "track": "Schiene 3",
+      "rooms": [
+        {
+          "room": "Aula",
+          "room_id": "r1",
+          "capacity": 20,
+          "workshop": {
+            "workshop_id": "ws02",
+            "title": "Collage und Haltung",
+            "track": "Schiene 3",
+            "track_index": 2,
+            "room": "Aula",
+            "room_id": "r1",
+            "room_capacity": 20,
+            "leaders": [
+              {
+                "id": "p10",
+                "name": "Person 10"
+              },
+              {
+                "id": "p54",
+                "name": "Person 54"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p27",
+                "name": "Person 27",
+                "preference_rank": 1
+              },
+              {
+                "id": "p42",
+                "name": "Person 42",
+                "preference_rank": 1
+              },
+              {
+                "id": "p09",
+                "name": "Person 09",
+                "preference_rank": 2
+              },
+              {
+                "id": "p29",
+                "name": "Person 29",
+                "preference_rank": 2
+              },
+              {
+                "id": "p38",
+                "name": "Person 38",
+                "preference_rank": 2
+              },
+              {
+                "id": "p39",
+                "name": "Person 39",
+                "preference_rank": 2
+              },
+              {
+                "id": "p48",
+                "name": "Person 48",
+                "preference_rank": 2
+              },
+              {
+                "id": "p08",
+                "name": "Person 08",
+                "preference_rank": 3
+              },
+              {
+                "id": "p16",
+                "name": "Person 16",
+                "preference_rank": 3
+              },
+              {
+                "id": "p34",
+                "name": "Person 34",
+                "preference_rank": 3
+              },
+              {
+                "id": "p18",
+                "name": "Person 18",
+                "preference_rank": 4
+              },
+              {
+                "id": "p22",
+                "name": "Person 22",
+                "preference_rank": 4
+              },
+              {
+                "id": "p17",
+                "name": "Person 17",
+                "preference_rank": 6
+              },
+              {
+                "id": "p25",
+                "name": "Person 25",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 14,
+            "occupancy": 16
+          }
+        },
+        {
+          "room": "Atelier",
+          "room_id": "r2",
+          "capacity": 14,
+          "workshop": {
+            "workshop_id": "ws10",
+            "title": "Prompting fuer Einsteiger",
+            "track": "Schiene 3",
+            "track_index": 2,
+            "room": "Atelier",
+            "room_id": "r2",
+            "room_capacity": 14,
+            "leaders": [
+              {
+                "id": "p24",
+                "name": "Person 24"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p19",
+                "name": "Person 19",
+                "preference_rank": 1
+              },
+              {
+                "id": "p32",
+                "name": "Person 32",
+                "preference_rank": 1
+              },
+              {
+                "id": "p33",
+                "name": "Person 33",
+                "preference_rank": 1
+              },
+              {
+                "id": "p01",
+                "name": "Person 01",
+                "preference_rank": 2
+              },
+              {
+                "id": "p03",
+                "name": "Person 03",
+                "preference_rank": 2
+              },
+              {
+                "id": "p05",
+                "name": "Person 05",
+                "preference_rank": 2
+              },
+              {
+                "id": "p20",
+                "name": "Person 20",
+                "preference_rank": 2
+              },
+              {
+                "id": "p41",
+                "name": "Person 41",
+                "preference_rank": 2
+              },
+              {
+                "id": "p02",
+                "name": "Person 02",
+                "preference_rank": 3
+              },
+              {
+                "id": "p12",
+                "name": "Person 12",
+                "preference_rank": 3
+              },
+              {
+                "id": "p37",
+                "name": "Person 37",
+                "preference_rank": 3
+              },
+              {
+                "id": "p30",
+                "name": "Person 30",
+                "preference_rank": 4
+              },
+              {
+                "id": "p49",
+                "name": "Person 49",
+                "preference_rank": 4
+              }
+            ],
+            "attendee_count": 13,
+            "occupancy": 14
+          }
+        },
+        {
+          "room": "Werkraum",
+          "room_id": "r3",
+          "capacity": 12,
+          "workshop": {
+            "workshop_id": "ws14",
+            "title": "Feedback ohne Abwehr",
+            "track": "Schiene 3",
+            "track_index": 2,
+            "room": "Werkraum",
+            "room_id": "r3",
+            "room_capacity": 12,
+            "leaders": [
+              {
+                "id": "p14",
+                "name": "Person 14"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p04",
+                "name": "Person 04",
+                "preference_rank": 1
+              },
+              {
+                "id": "p13",
+                "name": "Person 13",
+                "preference_rank": 1
+              },
+              {
+                "id": "p21",
+                "name": "Person 21",
+                "preference_rank": 1
+              },
+              {
+                "id": "p23",
+                "name": "Person 23",
+                "preference_rank": 1
+              },
+              {
+                "id": "p40",
+                "name": "Person 40",
+                "preference_rank": 2
+              },
+              {
+                "id": "p57",
+                "name": "Person 57",
+                "preference_rank": 2
+              },
+              {
+                "id": "p31",
+                "name": "Person 31",
+                "preference_rank": 4
+              },
+              {
+                "id": "p43",
+                "name": "Person 43",
+                "preference_rank": 4
+              },
+              {
+                "id": "p47",
+                "name": "Person 47",
+                "preference_rank": 4
+              },
+              {
+                "id": "p51",
+                "name": "Person 51",
+                "preference_rank": 4
+              },
+              {
+                "id": "p52",
+                "name": "Person 52",
+                "preference_rank": 4
+              }
+            ],
+            "attendee_count": 11,
+            "occupancy": 12
+          }
+        },
+        {
+          "room": "Seminar 1",
+          "room_id": "r4",
+          "capacity": 10,
+          "workshop": {
+            "workshop_id": "ws19",
+            "title": "Outdoormethoden fuer Gruppen",
+            "track": "Schiene 3",
+            "track_index": 2,
+            "room": "Seminar 1",
+            "room_id": "r4",
+            "room_capacity": 10,
+            "leaders": [
+              {
+                "id": "p55",
+                "name": "Person 55"
+              },
+              {
+                "id": "p15",
+                "name": "Person 15"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p11",
+                "name": "Person 11",
+                "preference_rank": 1
+              },
+              {
+                "id": "p44",
+                "name": "Person 44",
+                "preference_rank": 1
+              },
+              {
+                "id": "p36",
+                "name": "Person 36",
+                "preference_rank": 3
+              },
+              {
+                "id": "p53",
+                "name": "Person 53",
+                "preference_rank": 3
+              },
+              {
+                "id": "p50",
+                "name": "Person 50",
+                "preference_rank": 4
+              },
+              {
+                "id": "p06",
+                "name": "Person 06",
+                "preference_rank": 6
+              },
+              {
+                "id": "p07",
+                "name": "Person 07",
+                "preference_rank": 6
+              },
+              {
+                "id": "p58",
+                "name": "Person 58",
+                "preference_rank": 6
+              }
+            ],
+            "attendee_count": 8,
+            "occupancy": 10
+          }
+        },
+        {
+          "room": "Seminar 2",
+          "room_id": "r5",
+          "capacity": 8,
+          "workshop": {
+            "workshop_id": "ws08",
+            "title": "Datenschutz praktisch",
+            "track": "Schiene 3",
+            "track_index": 2,
+            "room": "Seminar 2",
+            "room_id": "r5",
+            "room_capacity": 8,
+            "leaders": [
+              {
+                "id": "p35",
+                "name": "Person 35"
+              },
+              {
+                "id": "p45",
+                "name": "Person 45"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p46",
+                "name": "Person 46",
+                "preference_rank": 1
+              },
+              {
+                "id": "p56",
+                "name": "Person 56",
+                "preference_rank": 1
+              },
+              {
+                "id": "p59",
+                "name": "Person 59",
+                "preference_rank": 1
+              },
+              {
+                "id": "p60",
+                "name": "Person 60",
+                "preference_rank": 1
+              },
+              {
+                "id": "p26",
+                "name": "Person 26",
+                "preference_rank": 2
+              },
+              {
+                "id": "p28",
+                "name": "Person 28",
+                "preference_rank": 2
+              }
+            ],
+            "attendee_count": 6,
+            "occupancy": 8
+          }
+        }
+      ]
+    },
+    {
+      "track": "Schiene 4",
+      "rooms": [
+        {
+          "room": "Aula",
+          "room_id": "r1",
+          "capacity": 20,
+          "workshop": {
+            "workshop_id": "ws20",
+            "title": "Zeitmanagement im Workshop",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Aula",
+            "room_id": "r1",
+            "room_capacity": 20,
+            "leaders": [
+              {
+                "id": "p16",
+                "name": "Person 16"
+              },
+              {
+                "id": "p25",
+                "name": "Person 25"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p28",
+                "name": "Person 28",
+                "preference_rank": 1
+              },
+              {
+                "id": "p36",
+                "name": "Person 36",
+                "preference_rank": 1
+              },
+              {
+                "id": "p10",
+                "name": "Person 10",
+                "preference_rank": 2
+              },
+              {
+                "id": "p11",
+                "name": "Person 11",
+                "preference_rank": 2
+              },
+              {
+                "id": "p17",
+                "name": "Person 17",
+                "preference_rank": 2
+              },
+              {
+                "id": "p21",
+                "name": "Person 21",
+                "preference_rank": 2
+              },
+              {
+                "id": "p27",
+                "name": "Person 27",
+                "preference_rank": 2
+              },
+              {
+                "id": "p53",
+                "name": "Person 53",
+                "preference_rank": 2
+              },
+              {
+                "id": "p24",
+                "name": "Person 24",
+                "preference_rank": 3
+              },
+              {
+                "id": "p29",
+                "name": "Person 29",
+                "preference_rank": 3
+              },
+              {
+                "id": "p39",
+                "name": "Person 39",
+                "preference_rank": 3
+              },
+              {
+                "id": "p58",
+                "name": "Person 58",
+                "preference_rank": 3
+              },
+              {
+                "id": "p45",
+                "name": "Person 45",
+                "preference_rank": 4
+              },
+              {
+                "id": "p41",
+                "name": "Person 41",
+                "preference_rank": 5
+              },
+              {
+                "id": "p49",
+                "name": "Person 49",
+                "preference_rank": 5
+              },
+              {
+                "id": "p31",
+                "name": "Person 31",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 16,
+            "occupancy": 18
+          }
+        },
+        {
+          "room": "Atelier",
+          "room_id": "r2",
+          "capacity": 14,
+          "workshop": {
+            "workshop_id": "ws12",
+            "title": "Moderation in schwierigen Gruppen",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Atelier",
+            "room_id": "r2",
+            "room_capacity": 14,
+            "leaders": [
+              {
+                "id": "p56",
+                "name": "Person 56"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p03",
+                "name": "Person 03",
+                "preference_rank": 1
+              },
+              {
+                "id": "p18",
+                "name": "Person 18",
+                "preference_rank": 1
+              },
+              {
+                "id": "p20",
+                "name": "Person 20",
+                "preference_rank": 1
+              },
+              {
+                "id": "p47",
+                "name": "Person 47",
+                "preference_rank": 1
+              },
+              {
+                "id": "p04",
+                "name": "Person 04",
+                "preference_rank": 2
+              },
+              {
+                "id": "p06",
+                "name": "Person 06",
+                "preference_rank": 2
+              },
+              {
+                "id": "p50",
+                "name": "Person 50",
+                "preference_rank": 2
+              },
+              {
+                "id": "p52",
+                "name": "Person 52",
+                "preference_rank": 2
+              },
+              {
+                "id": "p43",
+                "name": "Person 43",
+                "preference_rank": 3
+              },
+              {
+                "id": "p51",
+                "name": "Person 51",
+                "preference_rank": 3
+              },
+              {
+                "id": "p54",
+                "name": "Person 54",
+                "preference_rank": 3
+              },
+              {
+                "id": "p13",
+                "name": "Person 13",
+                "preference_rank": 4
+              },
+              {
+                "id": "p38",
+                "name": "Person 38",
+                "preference_rank": 4
+              }
+            ],
+            "attendee_count": 13,
+            "occupancy": 14
+          }
+        },
+        {
+          "room": "Werkraum",
+          "room_id": "r3",
+          "capacity": 12,
+          "workshop": {
+            "workshop_id": "ws06",
+            "title": "KI im Workshop",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Werkraum",
+            "room_id": "r3",
+            "room_capacity": 12,
+            "leaders": [
+              {
+                "id": "p05",
+                "name": "Person 05"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p02",
+                "name": "Person 02",
+                "preference_rank": 1
+              },
+              {
+                "id": "p15",
+                "name": "Person 15",
+                "preference_rank": 1
+              },
+              {
+                "id": "p37",
+                "name": "Person 37",
+                "preference_rank": 1
+              },
+              {
+                "id": "p14",
+                "name": "Person 14",
+                "preference_rank": 2
+              },
+              {
+                "id": "p22",
+                "name": "Person 22",
+                "preference_rank": 2
+              },
+              {
+                "id": "p33",
+                "name": "Person 33",
+                "preference_rank": 2
+              },
+              {
+                "id": "p42",
+                "name": "Person 42",
+                "preference_rank": 2
+              },
+              {
+                "id": "p60",
+                "name": "Person 60",
+                "preference_rank": 2
+              },
+              {
+                "id": "p44",
+                "name": "Person 44",
+                "preference_rank": 4
+              },
+              {
+                "id": "p48",
+                "name": "Person 48",
+                "preference_rank": 5
+              },
+              {
+                "id": "p57",
+                "name": "Person 57",
+                "preference_rank": 5
+              }
+            ],
+            "attendee_count": 11,
+            "occupancy": 12
+          }
+        },
+        {
+          "room": "Seminar 1",
+          "room_id": "r4",
+          "capacity": 10,
+          "workshop": {
+            "workshop_id": "ws03",
+            "title": "Impro zum Aufwaermen",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Seminar 1",
+            "room_id": "r4",
+            "room_capacity": 10,
+            "leaders": [
+              {
+                "id": "p26",
+                "name": "Person 26"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p35",
+                "name": "Person 35",
+                "preference_rank": 1
+              },
+              {
+                "id": "p55",
+                "name": "Person 55",
+                "preference_rank": 1
+              },
+              {
+                "id": "p34",
+                "name": "Person 34",
+                "preference_rank": 2
+              },
+              {
+                "id": "p09",
+                "name": "Person 09",
+                "preference_rank": 3
+              },
+              {
+                "id": "p12",
+                "name": "Person 12",
+                "preference_rank": null
+              },
+              {
+                "id": "p46",
+                "name": "Person 46",
+                "preference_rank": null
+              },
+              {
+                "id": "p59",
+                "name": "Person 59",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 7,
+            "occupancy": 8
+          }
+        },
+        {
+          "room": "Seminar 2",
+          "room_id": "r5",
+          "capacity": 8,
+          "workshop": {
+            "workshop_id": "ws09",
+            "title": "Digitale Tools ohne Overload",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Seminar 2",
+            "room_id": "r5",
+            "room_capacity": 8,
+            "leaders": [
+              {
+                "id": "p07",
+                "name": "Person 07"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p01",
+                "name": "Person 01",
+                "preference_rank": 1
+              },
+              {
+                "id": "p30",
+                "name": "Person 30",
+                "preference_rank": 1
+              },
+              {
+                "id": "p19",
+                "name": "Person 19",
+                "preference_rank": 3
+              },
+              {
+                "id": "p23",
+                "name": "Person 23",
+                "preference_rank": 3
+              },
+              {
+                "id": "p32",
+                "name": "Person 32",
+                "preference_rank": 4
+              },
+              {
+                "id": "p08",
+                "name": "Person 08",
+                "preference_rank": 5
+              },
+              {
+                "id": "p40",
+                "name": "Person 40",
+                "preference_rank": null
+              }
+            ],
+            "attendee_count": 7,
+            "occupancy": 8
+          }
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "id": "p01",
+      "name": "Person 01",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "Person 02",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "Person 03",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p04",
+      "name": "Person 04",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p05",
+      "name": "Person 05",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum"
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "Person 06",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 6
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "Person 07",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 6
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2"
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "p08",
+      "name": "Person 08",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 5
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "p09",
+      "name": "Person 09",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Person 10",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Person 11",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Person 12",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": null
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Person 13",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 4
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Person 14",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Person 15",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Person 16",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula"
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Person 17",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 6
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        1,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "Person 18",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Person 19",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Person 20",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Person 21",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Person 22",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Person 23",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Person 24",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Person 25",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula"
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "Person 26",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1"
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Person 27",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Person 28",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "leader",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula"
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Person 29",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Person 30",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Person 31",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": null
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Person 32",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": 4
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Person 33",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "Person 34",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Person 35",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Person 36",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "Person 37",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": null
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "Person 38",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 4
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "Person 39",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "Person 40",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws09",
+          "workshop_title": "Digitale Tools ohne Overload",
+          "room": "Seminar 2",
+          "preference_rank": null
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Person 41",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 5
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Person 42",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "Person 43",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws16",
+          "workshop_title": "Projekte sichtbar machen",
+          "room": "Seminar 1",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "Person 44",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 4
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "Person 45",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 4
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "Person 46",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": null
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "Person 47",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "p48",
+      "name": "Person 48",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 5
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "Person 49",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws10",
+          "workshop_title": "Prompting fuer Einsteiger",
+          "room": "Atelier",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 5
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "Person 50",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        5,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "Person 51",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Person 52",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "Person 53",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "leader",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum"
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Person 54",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws02",
+          "workshop_title": "Collage und Haltung",
+          "room": "Aula"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "Person 55",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
+          "preference_rank": 5
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "leader",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1"
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": 1
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        5,
+        1
+      ]
+    },
+    {
+      "id": "p56",
+      "name": "Person 56",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 6
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws07",
+          "workshop_title": "Podcasting Basics",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "leader",
+          "workshop_id": "ws12",
+          "workshop_title": "Moderation in schwierigen Gruppen",
+          "room": "Atelier"
+        }
+      ],
+      "achieved_preference_ranks": [
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "p57",
+      "name": "Person 57",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws14",
+          "workshop_title": "Feedback ohne Abwehr",
+          "room": "Werkraum",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 5
+        }
+      ],
+      "achieved_preference_ranks": [
+        4,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "p58",
+      "name": "Person 58",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws18",
+          "workshop_title": "Barrierearm moderieren",
+          "room": "Aula",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws19",
+          "workshop_title": "Outdoormethoden fuer Gruppen",
+          "room": "Seminar 1",
+          "preference_rank": 6
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
+          "preference_rank": 3
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        1,
+        6,
+        3
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Person 59",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 2
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 1",
+          "preference_rank": null
+        }
+      ],
+      "achieved_preference_ranks": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Person 60",
+      "schedule": [
+        {
+          "track": "Schiene 1",
+          "mode": "attendee",
+          "workshop_id": "ws15",
+          "workshop_title": "Entscheiden mit vielen Interessen",
+          "room": "Atelier",
+          "preference_rank": 3
+        },
+        {
+          "track": "Schiene 2",
+          "mode": "attendee",
+          "workshop_id": "ws11",
+          "workshop_title": "Konflikte klaeren",
+          "room": "Seminar 1",
+          "preference_rank": 4
+        },
+        {
+          "track": "Schiene 3",
+          "mode": "attendee",
+          "workshop_id": "ws08",
+          "workshop_title": "Datenschutz praktisch",
+          "room": "Seminar 2",
+          "preference_rank": 1
+        },
+        {
+          "track": "Schiene 4",
+          "mode": "attendee",
+          "workshop_id": "ws06",
+          "workshop_title": "KI im Workshop",
+          "room": "Werkraum",
+          "preference_rank": 2
+        }
+      ],
+      "achieved_preference_ranks": [
+        3,
+        4,
+        1,
+        2
+      ]
+    }
+  ],
+  "stats": {
+    "rank_hits": {
+      "1": 59,
+      "2": 54,
+      "3": 40,
+      "4": 26,
+      "5": 16,
+      "6": 5
+    },
+    "unchosen_assignments": 14,
+    "total_attendee_assignments": 214
+  }
+}

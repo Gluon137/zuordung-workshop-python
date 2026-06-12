@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+demo_output.json
+demo_report.txt
+

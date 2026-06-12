@@ -1,0 +1,937 @@
+{
+  "tracks": [
+    "Schiene 1",
+    "Schiene 2",
+    "Schiene 3",
+    "Schiene 4"
+  ],
+  "rooms": [
+    {
+      "id": "r1",
+      "name": "Aula",
+      "capacity": 20
+    },
+    {
+      "id": "r2",
+      "name": "Atelier",
+      "capacity": 14
+    },
+    {
+      "id": "r3",
+      "name": "Werkraum",
+      "capacity": 12
+    },
+    {
+      "id": "r4",
+      "name": "Seminar 1",
+      "capacity": 10
+    },
+    {
+      "id": "r5",
+      "name": "Seminar 2",
+      "capacity": 8
+    }
+  ],
+  "workshops": [
+    {
+      "id": "ws01",
+      "title": "Visual Storytelling",
+      "theme": "Kreativ",
+      "leaders": [
+        "p21",
+        "p12"
+      ]
+    },
+    {
+      "id": "ws02",
+      "title": "Collage und Haltung",
+      "theme": "Kreativ",
+      "leaders": [
+        "p10",
+        "p54"
+      ]
+    },
+    {
+      "id": "ws03",
+      "title": "Impro zum Aufwaermen",
+      "theme": "Kreativ",
+      "leaders": [
+        "p26"
+      ]
+    },
+    {
+      "id": "ws04",
+      "title": "Kreative Schreibimpulse",
+      "theme": "Kreativ",
+      "leaders": [
+        "p42"
+      ]
+    },
+    {
+      "id": "ws05",
+      "title": "Sketchnotes fuer Teams",
+      "theme": "Kreativ",
+      "leaders": [
+        "p04"
+      ]
+    },
+    {
+      "id": "ws06",
+      "title": "KI im Workshop",
+      "theme": "Digital",
+      "leaders": [
+        "p05"
+      ]
+    },
+    {
+      "id": "ws07",
+      "title": "Podcasting Basics",
+      "theme": "Digital",
+      "leaders": [
+        "p53"
+      ]
+    },
+    {
+      "id": "ws08",
+      "title": "Datenschutz praktisch",
+      "theme": "Digital",
+      "leaders": [
+        "p35",
+        "p45"
+      ]
+    },
+    {
+      "id": "ws09",
+      "title": "Digitale Tools ohne Overload",
+      "theme": "Digital",
+      "leaders": [
+        "p07"
+      ]
+    },
+    {
+      "id": "ws10",
+      "title": "Prompting fuer Einsteiger",
+      "theme": "Digital",
+      "leaders": [
+        "p24"
+      ]
+    },
+    {
+      "id": "ws11",
+      "title": "Konflikte klaeren",
+      "theme": "Kooperation",
+      "leaders": [
+        "p38"
+      ]
+    },
+    {
+      "id": "ws12",
+      "title": "Moderation in schwierigen Gruppen",
+      "theme": "Kooperation",
+      "leaders": [
+        "p56"
+      ]
+    },
+    {
+      "id": "ws13",
+      "title": "Peer-Learning gut designen",
+      "theme": "Kooperation",
+      "leaders": [
+        "p33",
+        "p09"
+      ]
+    },
+    {
+      "id": "ws14",
+      "title": "Feedback ohne Abwehr",
+      "theme": "Kooperation",
+      "leaders": [
+        "p14"
+      ]
+    },
+    {
+      "id": "ws15",
+      "title": "Entscheiden mit vielen Interessen",
+      "theme": "Kooperation",
+      "leaders": [
+        "p03"
+      ]
+    },
+    {
+      "id": "ws16",
+      "title": "Projekte sichtbar machen",
+      "theme": "Praxis",
+      "leaders": [
+        "p06"
+      ]
+    },
+    {
+      "id": "ws17",
+      "title": "Energizer mit wenig Material",
+      "theme": "Praxis",
+      "leaders": [
+        "p28"
+      ]
+    },
+    {
+      "id": "ws18",
+      "title": "Barrierearm moderieren",
+      "theme": "Praxis",
+      "leaders": [
+        "p27"
+      ]
+    },
+    {
+      "id": "ws19",
+      "title": "Outdoormethoden fuer Gruppen",
+      "theme": "Praxis",
+      "leaders": [
+        "p55",
+        "p15"
+      ]
+    },
+    {
+      "id": "ws20",
+      "title": "Zeitmanagement im Workshop",
+      "theme": "Praxis",
+      "leaders": [
+        "p16",
+        "p25"
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "id": "p01",
+      "name": "Person 01",
+      "choices": [
+        "ws09",
+        "ws10",
+        "ws14",
+        "ws13",
+        "ws17",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "Person 02",
+      "choices": [
+        "ws06",
+        "ws16",
+        "ws10",
+        "ws14",
+        "ws09",
+        "ws12"
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "Person 03",
+      "choices": [
+        "ws12",
+        "ws10",
+        "ws08",
+        "ws14",
+        "ws13",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p04",
+      "name": "Person 04",
+      "choices": [
+        "ws14",
+        "ws12",
+        "ws13",
+        "ws16",
+        "ws03",
+        "ws15"
+      ]
+    },
+    {
+      "id": "p05",
+      "name": "Person 05",
+      "choices": [
+        "ws07",
+        "ws10",
+        "ws02",
+        "ws17",
+        "ws18",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "Person 06",
+      "choices": [
+        "ws13",
+        "ws12",
+        "ws11",
+        "ws09",
+        "ws15",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "Person 07",
+      "choices": [
+        "ws17",
+        "ws04",
+        "ws18",
+        "ws16",
+        "ws20",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p08",
+      "name": "Person 08",
+      "choices": [
+        "ws13",
+        "ws16",
+        "ws02",
+        "ws14",
+        "ws09",
+        "ws07"
+      ]
+    },
+    {
+      "id": "p09",
+      "name": "Person 09",
+      "choices": [
+        "ws17",
+        "ws02",
+        "ws03",
+        "ws05",
+        "ws19",
+        "ws01"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Person 10",
+      "choices": [
+        "ws16",
+        "ws20",
+        "ws18",
+        "ws19",
+        "ws07",
+        "ws09"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Person 11",
+      "choices": [
+        "ws19",
+        "ws20",
+        "ws09",
+        "ws11",
+        "ws12",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Person 12",
+      "choices": [
+        "ws11",
+        "ws13",
+        "ws10",
+        "ws17",
+        "ws18",
+        "ws14"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Person 13",
+      "choices": [
+        "ws14",
+        "ws17",
+        "ws10",
+        "ws12",
+        "ws08",
+        "ws15"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Person 14",
+      "choices": [
+        "ws11",
+        "ws06",
+        "ws17",
+        "ws04",
+        "ws05",
+        "ws08"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Person 15",
+      "choices": [
+        "ws06",
+        "ws01",
+        "ws02",
+        "ws04",
+        "ws05",
+        "ws08"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Person 16",
+      "choices": [
+        "ws18",
+        "ws06",
+        "ws02",
+        "ws03",
+        "ws05",
+        "ws04"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Person 17",
+      "choices": [
+        "ws18",
+        "ws20",
+        "ws04",
+        "ws05",
+        "ws01",
+        "ws02"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "Person 18",
+      "choices": [
+        "ws12",
+        "ws18",
+        "ws09",
+        "ws02",
+        "ws20",
+        "ws14"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Person 19",
+      "choices": [
+        "ws10",
+        "ws02",
+        "ws09",
+        "ws19",
+        "ws15",
+        "ws12"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Person 20",
+      "choices": [
+        "ws12",
+        "ws10",
+        "ws17",
+        "ws14",
+        "ws18",
+        "ws11"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Person 21",
+      "choices": [
+        "ws14",
+        "ws20",
+        "ws13",
+        "ws12",
+        "ws11",
+        "ws10"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Person 22",
+      "choices": [
+        "ws07",
+        "ws06",
+        "ws01",
+        "ws02",
+        "ws08",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Person 23",
+      "choices": [
+        "ws14",
+        "ws13",
+        "ws09",
+        "ws19",
+        "ws04",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Person 24",
+      "choices": [
+        "ws07",
+        "ws16",
+        "ws20",
+        "ws17",
+        "ws01",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Person 25",
+      "choices": [
+        "ws06",
+        "ws15",
+        "ws18",
+        "ws16",
+        "ws14",
+        "ws12"
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "Person 26",
+      "choices": [
+        "ws17",
+        "ws08",
+        "ws18",
+        "ws20",
+        "ws07",
+        "ws09"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Person 27",
+      "choices": [
+        "ws02",
+        "ws20",
+        "ws01",
+        "ws11",
+        "ws05",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Person 28",
+      "choices": [
+        "ws20",
+        "ws08",
+        "ws15",
+        "ws01",
+        "ws18",
+        "ws16"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Person 29",
+      "choices": [
+        "ws13",
+        "ws02",
+        "ws20",
+        "ws03",
+        "ws15",
+        "ws01"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Person 30",
+      "choices": [
+        "ws09",
+        "ws17",
+        "ws07",
+        "ws10",
+        "ws19",
+        "ws03"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Person 31",
+      "choices": [
+        "ws13",
+        "ws15",
+        "ws11",
+        "ws14",
+        "ws16",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Person 32",
+      "choices": [
+        "ws10",
+        "ws15",
+        "ws13",
+        "ws09",
+        "ws12",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Person 33",
+      "choices": [
+        "ws10",
+        "ws06",
+        "ws04",
+        "ws17",
+        "ws09",
+        "ws11"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "Person 34",
+      "choices": [
+        "ws01",
+        "ws03",
+        "ws02",
+        "ws04",
+        "ws12",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Person 35",
+      "choices": [
+        "ws03",
+        "ws19",
+        "ws07",
+        "ws02",
+        "ws04",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Person 36",
+      "choices": [
+        "ws20",
+        "ws17",
+        "ws19",
+        "ws18",
+        "ws10",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "Person 37",
+      "choices": [
+        "ws06",
+        "ws07",
+        "ws10",
+        "ws04",
+        "ws08",
+        "ws03"
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "Person 38",
+      "choices": [
+        "ws15",
+        "ws02",
+        "ws13",
+        "ws12",
+        "ws03",
+        "ws17"
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "Person 39",
+      "choices": [
+        "ws18",
+        "ws02",
+        "ws20",
+        "ws03",
+        "ws16",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "Person 40",
+      "choices": [
+        "ws15",
+        "ws14",
+        "ws13",
+        "ws05",
+        "ws16",
+        "ws12"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Person 41",
+      "choices": [
+        "ws18",
+        "ws10",
+        "ws16",
+        "ws08",
+        "ws20",
+        "ws05"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Person 42",
+      "choices": [
+        "ws02",
+        "ws06",
+        "ws16",
+        "ws05",
+        "ws10",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "Person 43",
+      "choices": [
+        "ws07",
+        "ws16",
+        "ws12",
+        "ws14",
+        "ws05",
+        "ws03"
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "Person 44",
+      "choices": [
+        "ws19",
+        "ws07",
+        "ws01",
+        "ws06",
+        "ws09",
+        "ws16"
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "Person 45",
+      "choices": [
+        "ws04",
+        "ws02",
+        "ws01",
+        "ws20",
+        "ws07",
+        "ws16"
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "Person 46",
+      "choices": [
+        "ws08",
+        "ws04",
+        "ws02",
+        "ws05",
+        "ws01",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "Person 47",
+      "choices": [
+        "ws12",
+        "ws17",
+        "ws11",
+        "ws14",
+        "ws08",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p48",
+      "name": "Person 48",
+      "choices": [
+        "ws01",
+        "ws02",
+        "ws07",
+        "ws19",
+        "ws06",
+        "ws04"
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "Person 49",
+      "choices": [
+        "ws17",
+        "ws18",
+        "ws16",
+        "ws10",
+        "ws20",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "Person 50",
+      "choices": [
+        "ws11",
+        "ws12",
+        "ws13",
+        "ws19",
+        "ws17",
+        "ws06"
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "Person 51",
+      "choices": [
+        "ws15",
+        "ws01",
+        "ws12",
+        "ws14",
+        "ws07",
+        "ws02"
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Person 52",
+      "choices": [
+        "ws17",
+        "ws12",
+        "ws11",
+        "ws14",
+        "ws16",
+        "ws07"
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "Person 53",
+      "choices": [
+        "ws05",
+        "ws20",
+        "ws19",
+        "ws16",
+        "ws03",
+        "ws18"
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Person 54",
+      "choices": [
+        "ws11",
+        "ws01",
+        "ws12",
+        "ws13",
+        "ws14",
+        "ws04"
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "Person 55",
+      "choices": [
+        "ws03",
+        "ws01",
+        "ws05",
+        "ws02",
+        "ws04",
+        "ws13"
+      ]
+    },
+    {
+      "id": "p56",
+      "name": "Person 56",
+      "choices": [
+        "ws08",
+        "ws07",
+        "ws10",
+        "ws09",
+        "ws06",
+        "ws17"
+      ]
+    },
+    {
+      "id": "p57",
+      "name": "Person 57",
+      "choices": [
+        "ws18",
+        "ws14",
+        "ws08",
+        "ws17",
+        "ws06",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p58",
+      "name": "Person 58",
+      "choices": [
+        "ws18",
+        "ws15",
+        "ws20",
+        "ws17",
+        "ws14",
+        "ws19"
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Person 59",
+      "choices": [
+        "ws08",
+        "ws15",
+        "ws11",
+        "ws10",
+        "ws02",
+        "ws01"
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Person 60",
+      "choices": [
+        "ws08",
+        "ws06",
+        "ws15",
+        "ws11",
+        "ws12",
+        "ws10"
+      ]
+    }
+  ],
+  "preference_weights": [
+    100,
+    70,
+    45,
+    25,
+    10,
+    5
+  ],
+  "solver": {
+    "time_limit_seconds": 20,
+    "num_workers": 8
+  }
+}

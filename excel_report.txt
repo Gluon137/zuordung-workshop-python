@@ -1,0 +1,99 @@
+Status: FEASIBLE
+Objective value: 12315
+
+Preference summary:
+  Rank 1: 59
+  Rank 2: 54
+  Rank 3: 40
+  Rank 4: 26
+  Rank 5: 16
+  Rank 6: 5
+  Unchosen fallback assignments: 14
+
+Schedule by track:
+- Schiene 1
+  Aula (20): Energizer mit wenig Material [ws17] | Leitung: Person 28 | Belegung: 20/20
+  Atelier (14): Entscheiden mit vielen Interessen [ws15] | Leitung: Person 03 | Belegung: 13/14
+  Werkraum (12): Visual Storytelling [ws01] | Leitung: Person 21, Person 12 | Belegung: 11/12
+  Seminar 1 (10): Projekte sichtbar machen [ws16] | Leitung: Person 06 | Belegung: 10/10
+  Seminar 2 (8): Sketchnotes fuer Teams [ws05] | Leitung: Person 04 | Belegung: 6/8
+- Schiene 2
+  Aula (20): Barrierearm moderieren [ws18] | Leitung: Person 27 | Belegung: 17/20
+  Atelier (14): Peer-Learning gut designen [ws13] | Leitung: Person 33, Person 09 | Belegung: 13/14
+  Werkraum (12): Podcasting Basics [ws07] | Leitung: Person 53 | Belegung: 12/12
+  Seminar 1 (10): Konflikte klaeren [ws11] | Leitung: Person 38 | Belegung: 10/10
+  Seminar 2 (8): Kreative Schreibimpulse [ws04] | Leitung: Person 42 | Belegung: 8/8
+- Schiene 3
+  Aula (20): Collage und Haltung [ws02] | Leitung: Person 10, Person 54 | Belegung: 16/20
+  Atelier (14): Prompting fuer Einsteiger [ws10] | Leitung: Person 24 | Belegung: 14/14
+  Werkraum (12): Feedback ohne Abwehr [ws14] | Leitung: Person 14 | Belegung: 12/12
+  Seminar 1 (10): Outdoormethoden fuer Gruppen [ws19] | Leitung: Person 55, Person 15 | Belegung: 10/10
+  Seminar 2 (8): Datenschutz praktisch [ws08] | Leitung: Person 35, Person 45 | Belegung: 8/8
+- Schiene 4
+  Aula (20): Zeitmanagement im Workshop [ws20] | Leitung: Person 16, Person 25 | Belegung: 18/20
+  Atelier (14): Moderation in schwierigen Gruppen [ws12] | Leitung: Person 56 | Belegung: 14/14
+  Werkraum (12): KI im Workshop [ws06] | Leitung: Person 05 | Belegung: 12/12
+  Seminar 1 (10): Impro zum Aufwaermen [ws03] | Leitung: Person 26 | Belegung: 8/10
+  Seminar 2 (8): Digitale Tools ohne Overload [ws09] | Leitung: Person 07 | Belegung: 8/8
+
+Participant schedules:
+- Person 01: Schiene 1: Energizer mit wenig Material (Aula, Rang 5) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 4) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 2) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 1)
+- Person 02: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 2) | Schiene 2: Barrierearm moderieren (Aula, ohne Wunsch) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 3) | Schiene 4: KI im Workshop (Werkraum, Rang 1)
+- Person 03: Schiene 1: LEITET Entscheiden mit vielen Interessen (Atelier) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 5) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 2) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 1)
+- Person 04: Schiene 1: LEITET Sketchnotes fuer Teams (Seminar 2) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 3) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 1) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 2)
+- Person 05: Schiene 1: Energizer mit wenig Material (Aula, Rang 4) | Schiene 2: Podcasting Basics (Werkraum, Rang 1) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 2) | Schiene 4: LEITET KI im Workshop (Werkraum)
+- Person 06: Schiene 1: LEITET Projekte sichtbar machen (Seminar 1) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 1) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 6) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 2)
+- Person 07: Schiene 1: Energizer mit wenig Material (Aula, Rang 1) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 2) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 6) | Schiene 4: LEITET Digitale Tools ohne Overload (Seminar 2)
+- Person 08: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 2) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 3) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 5)
+- Person 09: Schiene 1: Energizer mit wenig Material (Aula, Rang 1) | Schiene 2: LEITET Peer-Learning gut designen (Atelier) | Schiene 3: Collage und Haltung (Aula, Rang 2) | Schiene 4: Impro zum Aufwaermen (Seminar 1, Rang 3)
+- Person 10: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 1) | Schiene 2: Barrierearm moderieren (Aula, Rang 3) | Schiene 3: LEITET Collage und Haltung (Aula) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 11: Schiene 1: Sketchnotes fuer Teams (Seminar 2, ohne Wunsch) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 4) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 1) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 12: Schiene 1: LEITET Visual Storytelling (Werkraum) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 1) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 3) | Schiene 4: Impro zum Aufwaermen (Seminar 1, ohne Wunsch)
+- Person 13: Schiene 1: Energizer mit wenig Material (Aula, Rang 2) | Schiene 2: Barrierearm moderieren (Aula, ohne Wunsch) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 1) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 4)
+- Person 14: Schiene 1: Energizer mit wenig Material (Aula, Rang 3) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 1) | Schiene 3: LEITET Feedback ohne Abwehr (Werkraum) | Schiene 4: KI im Workshop (Werkraum, Rang 2)
+- Person 15: Schiene 1: Visual Storytelling (Werkraum, Rang 2) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 4) | Schiene 3: LEITET Outdoormethoden fuer Gruppen (Seminar 1) | Schiene 4: KI im Workshop (Werkraum, Rang 1)
+- Person 16: Schiene 1: Sketchnotes fuer Teams (Seminar 2, Rang 5) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 3) | Schiene 4: LEITET Zeitmanagement im Workshop (Aula)
+- Person 17: Schiene 1: Sketchnotes fuer Teams (Seminar 2, Rang 4) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 6) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 18: Schiene 1: Entscheiden mit vielen Interessen (Atelier, ohne Wunsch) | Schiene 2: Barrierearm moderieren (Aula, Rang 2) | Schiene 3: Collage und Haltung (Aula, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 1)
+- Person 19: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 5) | Schiene 2: Kreative Schreibimpulse (Seminar 2, ohne Wunsch) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 1) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 3)
+- Person 20: Schiene 1: Energizer mit wenig Material (Aula, Rang 3) | Schiene 2: Barrierearm moderieren (Aula, Rang 5) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 2) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 1)
+- Person 21: Schiene 1: LEITET Visual Storytelling (Werkraum) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 3) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 1) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 22: Schiene 1: Visual Storytelling (Werkraum, Rang 3) | Schiene 2: Podcasting Basics (Werkraum, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 4) | Schiene 4: KI im Workshop (Werkraum, Rang 2)
+- Person 23: Schiene 1: Energizer mit wenig Material (Aula, ohne Wunsch) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 2) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 1) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 3)
+- Person 24: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 2) | Schiene 2: Podcasting Basics (Werkraum, Rang 1) | Schiene 3: LEITET Prompting fuer Einsteiger (Atelier) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 3)
+- Person 25: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 2) | Schiene 2: Barrierearm moderieren (Aula, Rang 3) | Schiene 3: Collage und Haltung (Aula, ohne Wunsch) | Schiene 4: LEITET Zeitmanagement im Workshop (Aula)
+- Person 26: Schiene 1: Energizer mit wenig Material (Aula, Rang 1) | Schiene 2: Barrierearm moderieren (Aula, Rang 3) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 2) | Schiene 4: LEITET Impro zum Aufwaermen (Seminar 1)
+- Person 27: Schiene 1: Visual Storytelling (Werkraum, Rang 3) | Schiene 2: LEITET Barrierearm moderieren (Aula) | Schiene 3: Collage und Haltung (Aula, Rang 1) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 28: Schiene 1: LEITET Energizer mit wenig Material (Aula) | Schiene 2: Barrierearm moderieren (Aula, Rang 5) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 2) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 1)
+- Person 29: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 5) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 2) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 3)
+- Person 30: Schiene 1: Energizer mit wenig Material (Aula, Rang 2) | Schiene 2: Podcasting Basics (Werkraum, Rang 3) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 4) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 1)
+- Person 31: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 2) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 1) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 4) | Schiene 4: Zeitmanagement im Workshop (Aula, ohne Wunsch)
+- Person 32: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 2) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 3) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 1) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, Rang 4)
+- Person 33: Schiene 1: Energizer mit wenig Material (Aula, Rang 4) | Schiene 2: LEITET Peer-Learning gut designen (Atelier) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 1) | Schiene 4: KI im Workshop (Werkraum, Rang 2)
+- Person 34: Schiene 1: Visual Storytelling (Werkraum, Rang 1) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 4) | Schiene 3: Collage und Haltung (Aula, Rang 3) | Schiene 4: Impro zum Aufwaermen (Seminar 1, Rang 2)
+- Person 35: Schiene 1: Energizer mit wenig Material (Aula, ohne Wunsch) | Schiene 2: Podcasting Basics (Werkraum, Rang 3) | Schiene 3: LEITET Datenschutz praktisch (Seminar 2) | Schiene 4: Impro zum Aufwaermen (Seminar 1, Rang 1)
+- Person 36: Schiene 1: Energizer mit wenig Material (Aula, Rang 2) | Schiene 2: Barrierearm moderieren (Aula, Rang 4) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 3) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 1)
+- Person 37: Schiene 1: Projekte sichtbar machen (Seminar 1, ohne Wunsch) | Schiene 2: Podcasting Basics (Werkraum, Rang 2) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 3) | Schiene 4: KI im Workshop (Werkraum, Rang 1)
+- Person 38: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 1) | Schiene 2: LEITET Konflikte klaeren (Seminar 1) | Schiene 3: Collage und Haltung (Aula, Rang 2) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 4)
+- Person 39: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 5) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Collage und Haltung (Aula, Rang 2) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 3)
+- Person 40: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 1) | Schiene 2: Peer-Learning gut designen (Atelier, Rang 3) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 2) | Schiene 4: Digitale Tools ohne Overload (Seminar 2, ohne Wunsch)
+- Person 41: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 3) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 2) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 5)
+- Person 42: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 3) | Schiene 2: LEITET Kreative Schreibimpulse (Seminar 2) | Schiene 3: Collage und Haltung (Aula, Rang 1) | Schiene 4: KI im Workshop (Werkraum, Rang 2)
+- Person 43: Schiene 1: Projekte sichtbar machen (Seminar 1, Rang 2) | Schiene 2: Podcasting Basics (Werkraum, Rang 1) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 3)
+- Person 44: Schiene 1: Visual Storytelling (Werkraum, Rang 3) | Schiene 2: Podcasting Basics (Werkraum, Rang 2) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 1) | Schiene 4: KI im Workshop (Werkraum, Rang 4)
+- Person 45: Schiene 1: Visual Storytelling (Werkraum, Rang 3) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 1) | Schiene 3: LEITET Datenschutz praktisch (Seminar 2) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 4)
+- Person 46: Schiene 1: Sketchnotes fuer Teams (Seminar 2, Rang 4) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 2) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 1) | Schiene 4: Impro zum Aufwaermen (Seminar 1, ohne Wunsch)
+- Person 47: Schiene 1: Energizer mit wenig Material (Aula, Rang 2) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 3) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 1)
+- Person 48: Schiene 1: Visual Storytelling (Werkraum, Rang 1) | Schiene 2: Podcasting Basics (Werkraum, Rang 3) | Schiene 3: Collage und Haltung (Aula, Rang 2) | Schiene 4: KI im Workshop (Werkraum, Rang 5)
+- Person 49: Schiene 1: Energizer mit wenig Material (Aula, Rang 1) | Schiene 2: Barrierearm moderieren (Aula, Rang 2) | Schiene 3: Prompting fuer Einsteiger (Atelier, Rang 4) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 5)
+- Person 50: Schiene 1: Energizer mit wenig Material (Aula, Rang 5) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 1) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 2)
+- Person 51: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 1) | Schiene 2: Podcasting Basics (Werkraum, Rang 5) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 3)
+- Person 52: Schiene 1: Energizer mit wenig Material (Aula, Rang 1) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 3) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 4) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 2)
+- Person 53: Schiene 1: Sketchnotes fuer Teams (Seminar 2, Rang 1) | Schiene 2: LEITET Podcasting Basics (Werkraum) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 3) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 2)
+- Person 54: Schiene 1: Visual Storytelling (Werkraum, Rang 2) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 1) | Schiene 3: LEITET Collage und Haltung (Aula) | Schiene 4: Moderation in schwierigen Gruppen (Atelier, Rang 3)
+- Person 55: Schiene 1: Visual Storytelling (Werkraum, Rang 2) | Schiene 2: Kreative Schreibimpulse (Seminar 2, Rang 5) | Schiene 3: LEITET Outdoormethoden fuer Gruppen (Seminar 1) | Schiene 4: Impro zum Aufwaermen (Seminar 1, Rang 1)
+- Person 56: Schiene 1: Energizer mit wenig Material (Aula, Rang 6) | Schiene 2: Podcasting Basics (Werkraum, Rang 2) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 1) | Schiene 4: LEITET Moderation in schwierigen Gruppen (Atelier)
+- Person 57: Schiene 1: Energizer mit wenig Material (Aula, Rang 4) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Feedback ohne Abwehr (Werkraum, Rang 2) | Schiene 4: KI im Workshop (Werkraum, Rang 5)
+- Person 58: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 2) | Schiene 2: Barrierearm moderieren (Aula, Rang 1) | Schiene 3: Outdoormethoden fuer Gruppen (Seminar 1, Rang 6) | Schiene 4: Zeitmanagement im Workshop (Aula, Rang 3)
+- Person 59: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 2) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 3) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 1) | Schiene 4: Impro zum Aufwaermen (Seminar 1, ohne Wunsch)
+- Person 60: Schiene 1: Entscheiden mit vielen Interessen (Atelier, Rang 3) | Schiene 2: Konflikte klaeren (Seminar 1, Rang 4) | Schiene 3: Datenschutz praktisch (Seminar 2, Rang 1) | Schiene 4: KI im Workshop (Werkraum, Rang 2)
