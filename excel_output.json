@@ -1,6 +1,8 @@
 {
   "status": "FEASIBLE",
+  "optimization_mode": "preference",
   "objective_value": 12315,
+  "solver_objective_value": 12315,
   "tracks": [
     {
       "track": "Schiene 1",
@@ -110,13 +112,13 @@
                 "preference_rank": 6
               },
               {
-                "id": "p23",
-                "name": "Person 23",
+                "id": "p18",
+                "name": "Person 18",
                 "preference_rank": null
               },
               {
-                "id": "p35",
-                "name": "Person 35",
+                "id": "p37",
+                "name": "Person 37",
                 "preference_rank": null
               }
             ],
@@ -197,15 +199,10 @@
                 "id": "p29",
                 "name": "Person 29",
                 "preference_rank": 5
-              },
-              {
-                "id": "p18",
-                "name": "Person 18",
-                "preference_rank": null
               }
             ],
-            "attendee_count": 12,
-            "occupancy": 13
+            "attendee_count": 11,
+            "occupancy": 12
           }
         },
         {
@@ -275,10 +272,15 @@
                 "id": "p45",
                 "name": "Person 45",
                 "preference_rank": 3
+              },
+              {
+                "id": "p11",
+                "name": "Person 11",
+                "preference_rank": null
               }
             ],
-            "attendee_count": 9,
-            "occupancy": 11
+            "attendee_count": 10,
+            "occupancy": 12
           }
         },
         {
@@ -339,15 +341,10 @@
                 "id": "p39",
                 "name": "Person 39",
                 "preference_rank": 5
-              },
-              {
-                "id": "p37",
-                "name": "Person 37",
-                "preference_rank": null
               }
             ],
-            "attendee_count": 9,
-            "occupancy": 10
+            "attendee_count": 8,
+            "occupancy": 9
           }
         },
         {
@@ -390,13 +387,18 @@
                 "preference_rank": 5
               },
               {
-                "id": "p11",
-                "name": "Person 11",
+                "id": "p23",
+                "name": "Person 23",
+                "preference_rank": null
+              },
+              {
+                "id": "p35",
+                "name": "Person 35",
                 "preference_rank": null
               }
             ],
-            "attendee_count": 5,
-            "occupancy": 6
+            "attendee_count": 6,
+            "occupancy": 7
           }
         }
       ]
@@ -497,15 +499,10 @@
                 "id": "p02",
                 "name": "Person 02",
                 "preference_rank": null
-              },
-              {
-                "id": "p13",
-                "name": "Person 13",
-                "preference_rank": null
               }
             ],
-            "attendee_count": 16,
-            "occupancy": 17
+            "attendee_count": 15,
+            "occupancy": 16
           }
         },
         {
@@ -585,10 +582,15 @@
                 "id": "p03",
                 "name": "Person 03",
                 "preference_rank": 5
+              },
+              {
+                "id": "p19",
+                "name": "Person 19",
+                "preference_rank": null
               }
             ],
-            "attendee_count": 11,
-            "occupancy": 13
+            "attendee_count": 12,
+            "occupancy": 14
           }
         },
         {
@@ -789,8 +791,8 @@
                 "preference_rank": 5
               },
               {
-                "id": "p19",
-                "name": "Person 19",
+                "id": "p13",
+                "name": "Person 13",
                 "preference_rank": null
               }
             ],
@@ -1299,13 +1301,18 @@
                 "preference_rank": 5
               },
               {
-                "id": "p31",
-                "name": "Person 31",
+                "id": "p46",
+                "name": "Person 46",
+                "preference_rank": null
+              },
+              {
+                "id": "p59",
+                "name": "Person 59",
                 "preference_rank": null
               }
             ],
-            "attendee_count": 16,
-            "occupancy": 18
+            "attendee_count": 17,
+            "occupancy": 19
           }
         },
         {
@@ -1481,72 +1488,13 @@
           "room_id": "r4",
           "capacity": 10,
           "workshop": {
-            "workshop_id": "ws03",
-            "title": "Impro zum Aufwaermen",
+            "workshop_id": "ws09",
+            "title": "Digitale Tools ohne Overload",
             "track": "Schiene 4",
             "track_index": 3,
             "room": "Seminar 1",
             "room_id": "r4",
             "room_capacity": 10,
-            "leaders": [
-              {
-                "id": "p26",
-                "name": "Person 26"
-              }
-            ],
-            "attendees": [
-              {
-                "id": "p35",
-                "name": "Person 35",
-                "preference_rank": 1
-              },
-              {
-                "id": "p55",
-                "name": "Person 55",
-                "preference_rank": 1
-              },
-              {
-                "id": "p34",
-                "name": "Person 34",
-                "preference_rank": 2
-              },
-              {
-                "id": "p09",
-                "name": "Person 09",
-                "preference_rank": 3
-              },
-              {
-                "id": "p12",
-                "name": "Person 12",
-                "preference_rank": null
-              },
-              {
-                "id": "p46",
-                "name": "Person 46",
-                "preference_rank": null
-              },
-              {
-                "id": "p59",
-                "name": "Person 59",
-                "preference_rank": null
-              }
-            ],
-            "attendee_count": 7,
-            "occupancy": 8
-          }
-        },
-        {
-          "room": "Seminar 2",
-          "room_id": "r5",
-          "capacity": 8,
-          "workshop": {
-            "workshop_id": "ws09",
-            "title": "Digitale Tools ohne Overload",
-            "track": "Schiene 4",
-            "track_index": 3,
-            "room": "Seminar 2",
-            "room_id": "r5",
-            "room_capacity": 8,
             "leaders": [
               {
                 "id": "p07",
@@ -1583,6 +1531,60 @@
                 "id": "p08",
                 "name": "Person 08",
                 "preference_rank": 5
+              }
+            ],
+            "attendee_count": 6,
+            "occupancy": 7
+          }
+        },
+        {
+          "room": "Seminar 2",
+          "room_id": "r5",
+          "capacity": 8,
+          "workshop": {
+            "workshop_id": "ws03",
+            "title": "Impro zum Aufwaermen",
+            "track": "Schiene 4",
+            "track_index": 3,
+            "room": "Seminar 2",
+            "room_id": "r5",
+            "room_capacity": 8,
+            "leaders": [
+              {
+                "id": "p26",
+                "name": "Person 26"
+              }
+            ],
+            "attendees": [
+              {
+                "id": "p35",
+                "name": "Person 35",
+                "preference_rank": 1
+              },
+              {
+                "id": "p55",
+                "name": "Person 55",
+                "preference_rank": 1
+              },
+              {
+                "id": "p34",
+                "name": "Person 34",
+                "preference_rank": 2
+              },
+              {
+                "id": "p09",
+                "name": "Person 09",
+                "preference_rank": 3
+              },
+              {
+                "id": "p12",
+                "name": "Person 12",
+                "preference_rank": null
+              },
+              {
+                "id": "p31",
+                "name": "Person 31",
+                "preference_rank": null
               },
               {
                 "id": "p40",
@@ -1631,7 +1633,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 1
         }
       ],
@@ -1640,7 +1642,9 @@
         4,
         2,
         1
-      ]
+      ],
+      "penalty": 17,
+      "unchosen_assignments": 0
     },
     {
       "id": "p02",
@@ -1683,7 +1687,9 @@
         2,
         3,
         1
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p03",
@@ -1725,7 +1731,9 @@
         5,
         2,
         1
-      ]
+      ],
+      "penalty": 11,
+      "unchosen_assignments": 0
     },
     {
       "id": "p04",
@@ -1767,7 +1775,9 @@
         3,
         1,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p05",
@@ -1809,7 +1819,9 @@
         4,
         1,
         2
-      ]
+      ],
+      "penalty": 7,
+      "unchosen_assignments": 0
     },
     {
       "id": "p06",
@@ -1851,7 +1863,9 @@
         1,
         6,
         2
-      ]
+      ],
+      "penalty": 16,
+      "unchosen_assignments": 0
     },
     {
       "id": "p07",
@@ -1886,14 +1900,16 @@
           "mode": "leader",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2"
+          "room": "Seminar 1"
         }
       ],
       "achieved_preference_ranks": [
         1,
         2,
         6
-      ]
+      ],
+      "penalty": 16,
+      "unchosen_assignments": 0
     },
     {
       "id": "p08",
@@ -1928,7 +1944,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 5
         }
       ],
@@ -1937,7 +1953,9 @@
         1,
         3,
         5
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p09",
@@ -1971,7 +1989,7 @@
           "mode": "attendee",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "room": "Seminar 2",
           "preference_rank": 3
         }
       ],
@@ -1979,7 +1997,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p10",
@@ -2021,7 +2041,9 @@
         1,
         3,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p11",
@@ -2030,9 +2052,9 @@
         {
           "track": "Schiene 1",
           "mode": "attendee",
-          "workshop_id": "ws05",
-          "workshop_title": "Sketchnotes fuer Teams",
-          "room": "Seminar 2",
+          "workshop_id": "ws01",
+          "workshop_title": "Visual Storytelling",
+          "room": "Werkraum",
           "preference_rank": null
         },
         {
@@ -2064,7 +2086,9 @@
         4,
         1,
         2
-      ]
+      ],
+      "penalty": 37,
+      "unchosen_assignments": 1
     },
     {
       "id": "p12",
@@ -2098,14 +2122,16 @@
           "mode": "attendee",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "room": "Seminar 2",
           "preference_rank": null
         }
       ],
       "achieved_preference_ranks": [
         1,
         3
-      ]
+      ],
+      "penalty": 33,
+      "unchosen_assignments": 1
     },
     {
       "id": "p13",
@@ -2122,9 +2148,9 @@
         {
           "track": "Schiene 2",
           "mode": "attendee",
-          "workshop_id": "ws18",
-          "workshop_title": "Barrierearm moderieren",
-          "room": "Aula",
+          "workshop_id": "ws04",
+          "workshop_title": "Kreative Schreibimpulse",
+          "room": "Seminar 2",
           "preference_rank": null
         },
         {
@@ -2148,7 +2174,9 @@
         2,
         1,
         4
-      ]
+      ],
+      "penalty": 37,
+      "unchosen_assignments": 1
     },
     {
       "id": "p14",
@@ -2190,7 +2218,9 @@
         3,
         1,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p15",
@@ -2232,7 +2262,9 @@
         2,
         4,
         1
-      ]
+      ],
+      "penalty": 7,
+      "unchosen_assignments": 0
     },
     {
       "id": "p16",
@@ -2274,7 +2306,9 @@
         5,
         1,
         3
-      ]
+      ],
+      "penalty": 13,
+      "unchosen_assignments": 0
     },
     {
       "id": "p17",
@@ -2318,7 +2352,9 @@
         1,
         6,
         2
-      ]
+      ],
+      "penalty": 22,
+      "unchosen_assignments": 0
     },
     {
       "id": "p18",
@@ -2327,9 +2363,9 @@
         {
           "track": "Schiene 1",
           "mode": "attendee",
-          "workshop_id": "ws15",
-          "workshop_title": "Entscheiden mit vielen Interessen",
-          "room": "Atelier",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
           "preference_rank": null
         },
         {
@@ -2361,7 +2397,9 @@
         2,
         4,
         1
-      ]
+      ],
+      "penalty": 37,
+      "unchosen_assignments": 1
     },
     {
       "id": "p19",
@@ -2378,9 +2416,9 @@
         {
           "track": "Schiene 2",
           "mode": "attendee",
-          "workshop_id": "ws04",
-          "workshop_title": "Kreative Schreibimpulse",
-          "room": "Seminar 2",
+          "workshop_id": "ws13",
+          "workshop_title": "Peer-Learning gut designen",
+          "room": "Atelier",
           "preference_rank": null
         },
         {
@@ -2396,7 +2434,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 3
         }
       ],
@@ -2404,7 +2442,9 @@
         5,
         1,
         3
-      ]
+      ],
+      "penalty": 43,
+      "unchosen_assignments": 1
     },
     {
       "id": "p20",
@@ -2448,7 +2488,9 @@
         5,
         2,
         1
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p21",
@@ -2490,7 +2532,9 @@
         3,
         1,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p22",
@@ -2534,7 +2578,9 @@
         1,
         4,
         2
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p23",
@@ -2543,9 +2589,9 @@
         {
           "track": "Schiene 1",
           "mode": "attendee",
-          "workshop_id": "ws17",
-          "workshop_title": "Energizer mit wenig Material",
-          "room": "Aula",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
           "preference_rank": null
         },
         {
@@ -2569,7 +2615,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 3
         }
       ],
@@ -2577,7 +2623,9 @@
         2,
         1,
         3
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p24",
@@ -2619,7 +2667,9 @@
         2,
         1,
         3
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p25",
@@ -2660,7 +2710,9 @@
       "achieved_preference_ranks": [
         2,
         3
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p26",
@@ -2695,14 +2747,16 @@
           "mode": "leader",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1"
+          "room": "Seminar 2"
         }
       ],
       "achieved_preference_ranks": [
         1,
         3,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p27",
@@ -2744,7 +2798,9 @@
         3,
         1,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p28",
@@ -2786,7 +2842,9 @@
         5,
         2,
         1
-      ]
+      ],
+      "penalty": 11,
+      "unchosen_assignments": 0
     },
     {
       "id": "p29",
@@ -2830,7 +2888,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p30",
@@ -2865,7 +2925,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 1
         }
       ],
@@ -2874,7 +2934,9 @@
         3,
         4,
         1
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p31",
@@ -2907,9 +2969,9 @@
         {
           "track": "Schiene 4",
           "mode": "attendee",
-          "workshop_id": "ws20",
-          "workshop_title": "Zeitmanagement im Workshop",
-          "room": "Aula",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
+          "room": "Seminar 2",
           "preference_rank": null
         }
       ],
@@ -2917,7 +2979,9 @@
         2,
         1,
         4
-      ]
+      ],
+      "penalty": 37,
+      "unchosen_assignments": 1
     },
     {
       "id": "p32",
@@ -2952,7 +3016,7 @@
           "mode": "attendee",
           "workshop_id": "ws09",
           "workshop_title": "Digitale Tools ohne Overload",
-          "room": "Seminar 2",
+          "room": "Seminar 1",
           "preference_rank": 4
         }
       ],
@@ -2961,7 +3025,9 @@
         3,
         1,
         4
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p33",
@@ -3003,7 +3069,9 @@
         4,
         1,
         2
-      ]
+      ],
+      "penalty": 7,
+      "unchosen_assignments": 0
     },
     {
       "id": "p34",
@@ -3038,7 +3106,7 @@
           "mode": "attendee",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "room": "Seminar 2",
           "preference_rank": 2
         }
       ],
@@ -3047,7 +3115,9 @@
         4,
         3,
         2
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p35",
@@ -3056,9 +3126,9 @@
         {
           "track": "Schiene 1",
           "mode": "attendee",
-          "workshop_id": "ws17",
-          "workshop_title": "Energizer mit wenig Material",
-          "room": "Aula",
+          "workshop_id": "ws05",
+          "workshop_title": "Sketchnotes fuer Teams",
+          "room": "Seminar 2",
           "preference_rank": null
         },
         {
@@ -3081,14 +3151,16 @@
           "mode": "attendee",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "room": "Seminar 2",
           "preference_rank": 1
         }
       ],
       "achieved_preference_ranks": [
         3,
         1
-      ]
+      ],
+      "penalty": 33,
+      "unchosen_assignments": 1
     },
     {
       "id": "p36",
@@ -3132,7 +3204,9 @@
         4,
         3,
         1
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p37",
@@ -3141,9 +3215,9 @@
         {
           "track": "Schiene 1",
           "mode": "attendee",
-          "workshop_id": "ws16",
-          "workshop_title": "Projekte sichtbar machen",
-          "room": "Seminar 1",
+          "workshop_id": "ws17",
+          "workshop_title": "Energizer mit wenig Material",
+          "room": "Aula",
           "preference_rank": null
         },
         {
@@ -3175,7 +3249,9 @@
         2,
         3,
         1
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p38",
@@ -3217,7 +3293,9 @@
         1,
         2,
         4
-      ]
+      ],
+      "penalty": 7,
+      "unchosen_assignments": 0
     },
     {
       "id": "p39",
@@ -3261,7 +3339,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p40",
@@ -3294,8 +3374,8 @@
         {
           "track": "Schiene 4",
           "mode": "attendee",
-          "workshop_id": "ws09",
-          "workshop_title": "Digitale Tools ohne Overload",
+          "workshop_id": "ws03",
+          "workshop_title": "Impro zum Aufwaermen",
           "room": "Seminar 2",
           "preference_rank": null
         }
@@ -3304,7 +3384,9 @@
         1,
         3,
         2
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p41",
@@ -3348,7 +3430,9 @@
         1,
         2,
         5
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p42",
@@ -3390,7 +3474,9 @@
         3,
         1,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p43",
@@ -3434,7 +3520,9 @@
         1,
         4,
         3
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p44",
@@ -3478,7 +3566,9 @@
         2,
         1,
         4
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p45",
@@ -3520,7 +3610,9 @@
         3,
         1,
         4
-      ]
+      ],
+      "penalty": 9,
+      "unchosen_assignments": 0
     },
     {
       "id": "p46",
@@ -3553,9 +3645,9 @@
         {
           "track": "Schiene 4",
           "mode": "attendee",
-          "workshop_id": "ws03",
-          "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
           "preference_rank": null
         }
       ],
@@ -3563,7 +3655,9 @@
         4,
         2,
         1
-      ]
+      ],
+      "penalty": 37,
+      "unchosen_assignments": 1
     },
     {
       "id": "p47",
@@ -3607,7 +3701,9 @@
         3,
         4,
         1
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p48",
@@ -3651,7 +3747,9 @@
         3,
         2,
         5
-      ]
+      ],
+      "penalty": 14,
+      "unchosen_assignments": 0
     },
     {
       "id": "p49",
@@ -3695,7 +3793,9 @@
         2,
         4,
         5
-      ]
+      ],
+      "penalty": 17,
+      "unchosen_assignments": 0
     },
     {
       "id": "p50",
@@ -3739,7 +3839,9 @@
         1,
         4,
         2
-      ]
+      ],
+      "penalty": 17,
+      "unchosen_assignments": 0
     },
     {
       "id": "p51",
@@ -3783,7 +3885,9 @@
         5,
         4,
         3
-      ]
+      ],
+      "penalty": 19,
+      "unchosen_assignments": 0
     },
     {
       "id": "p52",
@@ -3827,7 +3931,9 @@
         3,
         4,
         2
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     },
     {
       "id": "p53",
@@ -3869,7 +3975,9 @@
         1,
         3,
         2
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p54",
@@ -3911,7 +4019,9 @@
         2,
         1,
         3
-      ]
+      ],
+      "penalty": 4,
+      "unchosen_assignments": 0
     },
     {
       "id": "p55",
@@ -3945,7 +4055,7 @@
           "mode": "attendee",
           "workshop_id": "ws03",
           "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "room": "Seminar 2",
           "preference_rank": 1
         }
       ],
@@ -3953,7 +4063,9 @@
         2,
         5,
         1
-      ]
+      ],
+      "penalty": 11,
+      "unchosen_assignments": 0
     },
     {
       "id": "p56",
@@ -3995,7 +4107,9 @@
         6,
         2,
         1
-      ]
+      ],
+      "penalty": 16,
+      "unchosen_assignments": 0
     },
     {
       "id": "p57",
@@ -4039,7 +4153,9 @@
         1,
         2,
         5
-      ]
+      ],
+      "penalty": 17,
+      "unchosen_assignments": 0
     },
     {
       "id": "p58",
@@ -4083,7 +4199,9 @@
         1,
         6,
         3
-      ]
+      ],
+      "penalty": 19,
+      "unchosen_assignments": 0
     },
     {
       "id": "p59",
@@ -4116,9 +4234,9 @@
         {
           "track": "Schiene 4",
           "mode": "attendee",
-          "workshop_id": "ws03",
-          "workshop_title": "Impro zum Aufwaermen",
-          "room": "Seminar 1",
+          "workshop_id": "ws20",
+          "workshop_title": "Zeitmanagement im Workshop",
+          "room": "Aula",
           "preference_rank": null
         }
       ],
@@ -4126,7 +4244,9 @@
         2,
         3,
         1
-      ]
+      ],
+      "penalty": 34,
+      "unchosen_assignments": 1
     },
     {
       "id": "p60",
@@ -4170,7 +4290,9 @@
         4,
         1,
         2
-      ]
+      ],
+      "penalty": 10,
+      "unchosen_assignments": 0
     }
   ],
   "stats": {
@@ -4183,6 +4305,8 @@
       "6": 5
     },
     "unchosen_assignments": 14,
+    "participants_with_unchosen": 14,
+    "max_person_penalty": 43,
     "total_attendee_assignments": 214
   }
 }

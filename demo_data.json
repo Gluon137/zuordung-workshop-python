@@ -932,6 +932,7 @@
   ],
   "solver": {
     "time_limit_seconds": 20,
-    "num_workers": 8
+    "num_workers": 8,
+    "optimization_mode": "preference"
   }
 }

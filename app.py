@@ -4,7 +4,7 @@ import json
 import tempfile
 from io import BytesIO
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import pandas as pd
 import streamlit as st
@@ -14,14 +14,20 @@ from generate_demo_data import build_demo_data, write_excel_workbook
 from workshop_optimizer import InputError, load_data, render_text_report, solve_schedule
 
 
-def build_demo_workbook_bytes() -> bytes:
+def build_demo_workbook_bytes(data: Optional[dict[str, Any]] = None) -> bytes:
+    if data is None:
+        data = build_demo_data()
     with tempfile.NamedTemporaryFile(delete=False, suffix=".xlsx") as tmp:
         tmp_path = Path(tmp.name)
     try:
-        write_excel_workbook(build_demo_data(), tmp_path)
+        write_excel_workbook(data, tmp_path)
         return tmp_path.read_bytes()
     finally:
         tmp_path.unlink(missing_ok=True)
+
+
+def build_demo_json_bytes(data: dict[str, Any]) -> bytes:
+    return (json.dumps(data, indent=2, ensure_ascii=True) + "\n").encode("utf-8")
 
 
 def save_uploaded_file(uploaded_file) -> Path:
@@ -49,6 +55,10 @@ def summarize_input(data: dict[str, Any]) -> pd.DataFrame:
             {"Kennzahl": "Schienen", "Wert": len(data["tracks"])},
             {"Kennzahl": "Raeume", "Wert": len(data["rooms"])},
             {"Kennzahl": "Workshops", "Wert": len(data["workshops"])},
+            {
+                "Kennzahl": "Ausgefallene Workshops",
+                "Wert": len(data.get("cancelled_workshops", [])),
+            },
             {"Kennzahl": "Teilnehmende", "Wert": len(data["participants"])},
             {"Kennzahl": "Leitungsrollen", "Wert": workshop_leaders},
             {
@@ -74,7 +84,8 @@ def build_schedule_frame(result: dict[str, Any]) -> pd.DataFrame:
                         "Workshop-ID": "",
                         "Leitung": "",
                         "Teilnehmende": 0,
-                        "Gesamtbelegung": 0,
+                        "Leitungen": 0,
+                        "Personen im Raum": 0,
                     }
                 )
                 continue
@@ -87,7 +98,8 @@ def build_schedule_frame(result: dict[str, Any]) -> pd.DataFrame:
                     "Workshop-ID": workshop["workshop_id"],
                     "Leitung": ", ".join(leader["name"] for leader in workshop["leaders"]),
                     "Teilnehmende": workshop["attendee_count"],
-                    "Gesamtbelegung": workshop["occupancy"],
+                    "Leitungen": workshop["leader_count"],
+                    "Personen im Raum": workshop["people_in_room"],
                 }
             )
     return pd.DataFrame(rows)
@@ -107,6 +119,8 @@ def build_participant_frame(result: dict[str, Any]) -> pd.DataFrame:
                     "Workshop-ID": item["workshop_id"],
                     "Raum": item["room"],
                     "Praeferenzrang": item.get("preference_rank"),
+                    "Wunschabweichung gesamt (Person)": participant.get("penalty", 0),
+                    "Ohne-Wunsch-Zuordnungen": participant.get("unchosen_assignments", 0),
                 }
             )
     return pd.DataFrame(rows)
@@ -133,14 +147,46 @@ def build_result_workbook_bytes(
     schedule_df = build_schedule_frame(result)
     participant_df = build_participant_frame(result)
     preference_df = build_preference_frame(result)
+    plan_matrix_df = (
+        schedule_df.assign(
+            Workshop=schedule_df.apply(
+                lambda row: (
+                    f"{row['Workshop-ID']} - {row['Workshop']}"
+                    if row["Workshop-ID"]
+                    else ""
+                ),
+                axis=1,
+            )
+        )
+        .pivot(index="Schiene", columns="Raum", values="Workshop")
+        .reindex(
+            index=input_data["tracks"],
+            columns=[room["name"] for room in input_data["rooms"]],
+        )
+        .fillna("")
+        .rename_axis(index="Track", columns=None)
+        .reset_index()
+    )
 
     overview_df = pd.DataFrame(
         [
             {"Kennzahl": "Status", "Wert": result["status"]},
+            {
+                "Kennzahl": "Optimierungsmodus",
+                "Wert": result.get("optimization_mode", "preference"),
+            },
             {"Kennzahl": "Zielfunktionswert", "Wert": result.get("objective_value", "")},
+            {
+                "Kennzahl": "Maximale Wunschabweichungspunkte",
+                "Wert": result["stats"].get("max_person_penalty", ""),
+            },
             {
                 "Kennzahl": "Zuordnungen ohne Wunsch",
                 "Wert": result["stats"]["unchosen_assignments"],
+            },
+            {
+                "Kennzahl": "Personen mit Zuordnung ohne Wunsch",
+                "Wert": result["stats"].get("participants_with_unchosen", ""),
             },
         ]
     )
@@ -152,6 +198,7 @@ def build_result_workbook_bytes(
         summary_df.to_excel(writer, sheet_name="Input Summary", index=False)
         preference_df.to_excel(writer, sheet_name="Preference Summary", index=False)
         schedule_df.to_excel(writer, sheet_name="Schedule", index=False)
+        plan_matrix_df.to_excel(writer, sheet_name="Planmatrix", index=False)
         participant_df.to_excel(writer, sheet_name="Participants", index=False)
         report_df.to_excel(writer, sheet_name="Report", index=False)
     return buffer.getvalue()
@@ -166,13 +213,75 @@ def render_sidebar() -> None:
         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         use_container_width=True,
     )
-    st.sidebar.download_button(
-        "Demo-Datei laden",
-        data=build_demo_workbook_bytes(),
-        file_name="demo_data.xlsx",
-        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        use_container_width=True,
+
+    st.sidebar.header("Synthetische Daten")
+    workshop_count = int(
+        st.sidebar.number_input(
+            "Workshops",
+            min_value=2,
+            value=20,
+            step=1,
+        )
     )
+    choice_count = int(
+        st.sidebar.number_input(
+            "Gewichtete Wahlen",
+            min_value=1,
+            max_value=10,
+            value=9,
+            step=1,
+        )
+    )
+    track_count = int(
+        st.sidebar.number_input(
+            "Schienen",
+            min_value=1,
+            value=4,
+            step=1,
+        )
+    )
+    participant_count = int(
+        st.sidebar.number_input(
+            "Teilnehmende",
+            min_value=1,
+            value=60,
+            step=1,
+        )
+    )
+    seed = int(
+        st.sidebar.number_input(
+            "Seed",
+            min_value=0,
+            value=7,
+            step=1,
+        )
+    )
+
+    try:
+        demo_data = build_demo_data(
+            workshop_count=workshop_count,
+            choice_count=choice_count,
+            track_count=track_count,
+            participant_count=participant_count,
+            seed=seed,
+        )
+    except ValueError as exc:
+        st.sidebar.error(f"Generator-Eingabefehler: {exc}")
+    else:
+        st.sidebar.download_button(
+            "Synthetische Excel-Datei laden",
+            data=build_demo_workbook_bytes(demo_data),
+            file_name="demo_data.xlsx",
+            mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            use_container_width=True,
+        )
+        st.sidebar.download_button(
+            "Synthetische JSON-Datei laden",
+            data=build_demo_json_bytes(demo_data),
+            file_name="demo_data.json",
+            mime="application/json",
+            use_container_width=True,
+        )
 
     st.sidebar.markdown(
         "\n".join(
@@ -193,16 +302,21 @@ def render_results(input_data: dict[str, Any], result: dict[str, Any], text_repo
     schedule_df = build_schedule_frame(result)
     participant_df = build_participant_frame(result)
 
-    metric_columns = st.columns(4)
+    metric_columns = st.columns(6)
     metric_columns[0].metric("Status", result["status"])
-    metric_columns[1].metric("Zielfunktionswert", result.get("objective_value", 0))
-    metric_columns[2].metric(
+    metric_columns[1].metric("Modus", result.get("optimization_mode", "preference"))
+    metric_columns[2].metric("Wunschpunkte", result.get("objective_value", 0))
+    metric_columns[3].metric(
+        "Max. Wunschabweichung",
+        result["stats"].get("max_person_penalty", 0),
+    )
+    metric_columns[4].metric(
         "Ohne Wunsch",
         result["stats"]["unchosen_assignments"],
     )
-    metric_columns[3].metric(
-        "Teilnahme-Zuordnungen",
-        result["stats"]["total_attendee_assignments"],
+    metric_columns[5].metric(
+        "Personen ohne Wunsch",
+        result["stats"].get("participants_with_unchosen", 0),
     )
 
     tabs = st.tabs(["Uebersicht", "Zeitplan", "Teilnehmende", "Downloads"])
@@ -219,7 +333,7 @@ def render_results(input_data: dict[str, Any], result: dict[str, Any], text_repo
             room_load_df = schedule_df.copy()
             room_load_df["Auslastung"] = room_load_df.apply(
                 lambda row: (
-                    f"{row['Gesamtbelegung']}/{row['Kapazitaet']}"
+                    f"{row['Teilnehmende']}/{row['Kapazitaet']}"
                     if row["Kapazitaet"]
                     else ""
                 ),
@@ -239,11 +353,20 @@ def render_results(input_data: dict[str, Any], result: dict[str, Any], text_repo
             st.markdown(f"**{track_name}**")
             track_df = schedule_df[schedule_df["Schiene"] == track_name].copy()
             track_df["Auslastung"] = track_df.apply(
-                lambda row: f"{row['Gesamtbelegung']}/{row['Kapazitaet']}", axis=1
+                lambda row: f"{row['Teilnehmende']}/{row['Kapazitaet']}", axis=1
             )
             st.dataframe(
                 track_df[
-                    ["Raum", "Kapazitaet", "Workshop", "Leitung", "Teilnehmende", "Auslastung"]
+                    [
+                        "Raum",
+                        "Kapazitaet",
+                        "Workshop",
+                        "Leitung",
+                        "Teilnehmende",
+                        "Leitungen",
+                        "Personen im Raum",
+                        "Auslastung",
+                    ]
                 ],
                 use_container_width=True,
                 hide_index=True,
@@ -251,6 +374,13 @@ def render_results(input_data: dict[str, Any], result: dict[str, Any], text_repo
 
     with tabs[2]:
         st.subheader("Teilnehmendenplaene")
+        st.caption(
+            "Wunschabweichungspunkte beschreiben, wie weit die erhaltenen "
+            "Workshops von den Prioritaeten abweichen: Rang 1 = 0 Punkte, "
+            "niedrigere Prioritaeten erhalten zunehmend mehr Punkte, eine "
+            "Zuordnung ohne Wunsch = 45 Punkte. Niedriger ist besser; "
+            "Leitungs-Schienen zaehlen 0 Punkte."
+        )
         people = ["Alle"] + sorted(participant_df["Person"].unique().tolist())
         selected_person = st.selectbox("Person filtern", people)
         visible_df = participant_df
@@ -314,7 +444,13 @@ def main() -> None:
             try:
                 input_data, result, text_report = run_optimizer_from_upload(uploaded_file)
             except InputError as exc:
-                st.error(f"Eingabefehler: {exc}")
+                st.error(f"{len(exc.errors)} Eingabefehler gefunden")
+                st.markdown(
+                    "\n".join(
+                        f"{index}. {error}"
+                        for index, error in enumerate(exc.errors, start=1)
+                    )
+                )
                 return
             except Exception as exc:  # pragma: no cover - defensive UI layer
                 st.error(f"Unerwarteter Fehler: {exc}")
@@ -325,6 +461,9 @@ def main() -> None:
 
     if "result" not in st.session_state:
         return
+
+    for warning in st.session_state["input_data"].get("warnings", []):
+        st.warning(warning)
 
     result = st.session_state["result"]
     if "error" in result:

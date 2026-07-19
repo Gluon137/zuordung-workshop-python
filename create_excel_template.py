@@ -12,7 +12,8 @@ def build_template_frames() -> dict[str, pd.DataFrame]:
         [
             {"key": "time_limit_seconds", "value": 30},
             {"key": "num_workers", "value": 8},
-            {"key": "preference_weights", "value": "100,70,45,25,10,5"},
+            {"key": "optimization_mode", "value": "preference"},
+            {"key": "preference_weights", "value": "100,70,45,25,10,5,4,3,2"},
         ]
     )
     tracks_df = pd.DataFrame(
@@ -32,9 +33,6 @@ def build_template_frames() -> dict[str, pd.DataFrame]:
             {
                 "workshop_id": "ws01",
                 "title": "Beispiel-Workshop",
-                "leader_ids": "",
-                "leader_1": "p01",
-                "leader_2": "p02",
                 "fixed_track": "",
                 "fixed_room": "",
             }
@@ -43,14 +41,20 @@ def build_template_frames() -> dict[str, pd.DataFrame]:
     participants_df = pd.DataFrame(
         [
             {
-                "participant_id": "p01",
-                "name": "Max Beispiel",
-                "choice_1": "ws01",
-                "choice_2": "",
-                "choice_3": "",
-                "choice_4": "",
-                "choice_5": "",
-                "choice_6": "",
+                "Name": "Max Beispiel",
+                "Email": "max.beispiel@example.org",
+                "Hosted/Co-hosted 1": "ws01",
+                "Hosted/Co-hosted 2": "",
+                "Hosted/Co-hosted 3": "",
+                "Priority 1": "",
+                "Priority 2": "",
+                "Priority 3": "",
+                "Priority 4": "",
+                "Priority 5": "",
+                "Priority 6": "",
+                "Priority 7": "",
+                "Priority 8": "",
+                "Priority 9": "",
             }
         ]
     )
